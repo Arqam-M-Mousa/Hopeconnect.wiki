@@ -32,7 +32,7 @@
 ## Project Documentation
 
 **Tool:** Docsify  
-**Access:** Served at port `3030` via `npm run docs:serve`  
+**Access:** Served at port `3030` via `npm run docs`  
 
 ### Content:
 - Getting Started Guide  
