@@ -5,4 +5,3 @@
 - [Database Schema](Database-Schema)
 - [Features](System-Features-Implementation)
 - [API Reference](Documentation-and-others)
-- [Deployment](deployment)
