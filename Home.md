@@ -15,5 +15,5 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-18.x-green)
 ![Express](https://img.shields.io/badge/Express.js-Backend-blue)
-![MySQL](https://img.shields.io/badge/MySQL-Database-blue)
+![MySQL](https://img.shields.io/badge/MySQL-Database-green)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
